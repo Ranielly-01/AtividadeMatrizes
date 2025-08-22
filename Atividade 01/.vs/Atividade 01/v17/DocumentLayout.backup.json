@@ -1,0 +1,197 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ranielly59303326\\Documents\\Senac\\Lista 2\\Atividade 01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2462B4AA-A117-429D-897A-2D7F8C047D9B}|..\\Atividade 10\\Atividade 10.csproj|c:\\users\\ranielly59303326\\documents\\senac\\lista 2\\atividade 10\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93C646B4-418D-43B6-89AE-75A016064883}|..\\Atividade 09\\Atividade 09.csproj|c:\\users\\ranielly59303326\\documents\\senac\\lista 2\\atividade 09\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB60CB6-FE25-403A-AAEF-44ADCD0C8370}|..\\Atividade 08\\Atividade 08.csproj|c:\\users\\ranielly59303326\\documents\\senac\\lista 2\\atividade 08\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{597362AB-4D2C-4DE3-A5BC-F0834CD3D5D8}|..\\Atividade 07\\Atividade 07.csproj|c:\\users\\ranielly59303326\\documents\\senac\\lista 2\\atividade 07\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC34F5C3-7FCA-43E5-8550-5052E73C194C}|..\\Atividade 06\\Atividade 06.csproj|c:\\users\\ranielly59303326\\documents\\senac\\lista 2\\atividade 06\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02010880-F75C-41ED-B765-5FD39461FD14}|..\\Atividade 05\\Atividade 05.csproj|c:\\users\\ranielly59303326\\documents\\senac\\lista 2\\atividade 05\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C28D3CE-4B97-4DCD-B6D9-1BA970396240}|..\\Atividade 04\\Atividade 04.csproj|c:\\users\\ranielly59303326\\documents\\senac\\lista 2\\atividade 04\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ranielly59303326\\Documents\\Senac\\Lista 2\\Atividade 02\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2373F3A1-752D-4F5C-9C75-6369E4F191D6}|..\\Atividade 03\\Atividade 03.csproj|c:\\users\\ranielly59303326\\documents\\senac\\lista 2\\atividade 03\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D827BB28-A9B0-43D0-93D2-6CCB8E85BEC3}|Atividade 01\\Atividade 01.csproj|c:\\users\\ranielly59303326\\documents\\senac\\lista 2\\atividade 01\\atividade 01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D827BB28-A9B0-43D0-93D2-6CCB8E85BEC3}|Atividade 01\\Atividade 01.csproj|solutionrelative:atividade 01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2C15F0A-DBBC-4821-A6D5-C06D34B4BE04}|..\\Atividade 2\\Atividade 02.csproj|c:\\users\\ranielly59303326\\documents\\senac\\lista 2\\atividade 2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ranielly59303326\\Documents\\Senac\\Lista 2\\Atividade 10\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Atividade 10\\Program.cs",
+              "ToolTip": "C:\\Users\\ranielly59303326\\Documents\\Senac\\Lista 2\\Atividade 10\\Program.cs*",
+              "RelativeToolTip": "..\\Atividade 10\\Program.cs*",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAgwA0AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T13:44:42.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ranielly59303326\\Documents\\Senac\\Lista 2\\Atividade 09\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Atividade 09\\Program.cs",
+              "ToolTip": "C:\\Users\\ranielly59303326\\Documents\\Senac\\Lista 2\\Atividade 09\\Program.cs",
+              "RelativeToolTip": "..\\Atividade 09\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA8wBwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T13:44:19.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ranielly59303326\\Documents\\Senac\\Lista 2\\Atividade 08\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Atividade 08\\Program.cs",
+              "ToolTip": "C:\\Users\\ranielly59303326\\Documents\\Senac\\Lista 2\\Atividade 08\\Program.cs",
+              "RelativeToolTip": "..\\Atividade 08\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T13:43:48.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ranielly59303326\\Documents\\Senac\\Lista 2\\Atividade 07\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Atividade 07\\Program.cs",
+              "ToolTip": "C:\\Users\\ranielly59303326\\Documents\\Senac\\Lista 2\\Atividade 07\\Program.cs",
+              "RelativeToolTip": "..\\Atividade 07\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAUwB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T13:33:01.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ranielly59303326\\Documents\\Senac\\Lista 2\\Atividade 06\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Atividade 06\\Program.cs",
+              "ToolTip": "C:\\Users\\ranielly59303326\\Documents\\Senac\\Lista 2\\Atividade 06\\Program.cs",
+              "RelativeToolTip": "..\\Atividade 06\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAgwAcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T13:27:16.79Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ranielly59303326\\Documents\\Senac\\Lista 2\\Atividade 02\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Atividade 02\\Program.cs",
+              "ToolTip": "C:\\Users\\ranielly59303326\\Documents\\Senac\\Lista 2\\Atividade 02\\Program.cs",
+              "RelativeToolTip": "..\\Atividade 02\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T13:26:17.456Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ranielly59303326\\Documents\\Senac\\Lista 2\\Atividade 05\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Atividade 05\\Program.cs",
+              "ToolTip": "C:\\Users\\ranielly59303326\\Documents\\Senac\\Lista 2\\Atividade 05\\Program.cs",
+              "RelativeToolTip": "..\\Atividade 05\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T12:45:13.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ranielly59303326\\Documents\\Senac\\Lista 2\\Atividade 04\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Atividade 04\\Program.cs",
+              "ToolTip": "C:\\Users\\ranielly59303326\\Documents\\Senac\\Lista 2\\Atividade 04\\Program.cs",
+              "RelativeToolTip": "..\\Atividade 04\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T12:26:11.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ranielly59303326\\Documents\\Senac\\Lista 2\\Atividade 03\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Atividade 03\\Program.cs",
+              "ToolTip": "C:\\Users\\ranielly59303326\\Documents\\Senac\\Lista 2\\Atividade 03\\Program.cs",
+              "RelativeToolTip": "..\\Atividade 03\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T12:25:45.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ranielly59303326\\Documents\\Senac\\Lista 2\\Atividade 2\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Atividade 2\\Program.cs",
+              "ToolTip": "C:\\Users\\ranielly59303326\\Documents\\Senac\\Lista 2\\Atividade 2\\Program.cs",
+              "RelativeToolTip": "..\\Atividade 2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T12:21:56.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ranielly59303326\\Documents\\Senac\\Lista 2\\Atividade 01\\Atividade 01\\Program.cs",
+              "RelativeDocumentMoniker": "Atividade 01\\Program.cs",
+              "ToolTip": "C:\\Users\\ranielly59303326\\Documents\\Senac\\Lista 2\\Atividade 01\\Atividade 01\\Program.cs",
+              "RelativeToolTip": "Atividade 01\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T12:18:27.199Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
